@@ -18,7 +18,7 @@ Codex inspected `lib/invoice.js`, `lib/pricing.js`, `config.js`, and the relevan
 
 ## Repository Evidence
 
-- Application and invoice fix: [commit 88bc22c](https://github.com/avinashad-s/Ledger/commit/88bc22cb04f661a9b1e43d3e33f4bbd4309a7d60).
-- README restoration: [commit e94f99e](https://github.com/avinashad-s/Ledger/commit/e94f99eb0fdd1aa2ffb1d8e3aa478aaf5d1a83f5).
-- This evidence report is being added to `main` in a separate commit.
+- Application and invoice fix: [commit 88bc22c](https://github.com/avinashad-ds/Ledger/commit/88bc22cb04f661a9b1e43d3e33f4bbd4309a7d60).
+- README restoration: [commit e94f99e](https://github.com/avinashad-ds/Ledger/commit/e94f99eb0fdd1aa2ffb1d8e3aa478aaf5d1a83f5).
+- Evidence report: [commit 13af69c](https://github.com/avinashad-ds/Ledger/commit/13af69c19ae001c2e492f1abfb5b05e188f9136a).
 
